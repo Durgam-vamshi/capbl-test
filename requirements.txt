@@ -1,0 +1,11 @@
+ddgs
+langchain
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-groq
+langchain-chroma
+langsmith
+pypdf
+python-dotenv
+gradio
